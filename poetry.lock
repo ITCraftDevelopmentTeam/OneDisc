@@ -864,13 +864,13 @@ files = [
 
 [[package]]
 name = "nuitka"
-version = "4.3.5"
+version = "4.4.4"
 description = "Python compiler with full language support and CPython compatibility"
 optional = false
 python-versions = "*"
 groups = ["dev"]
 files = [
-    {file = "nuitka-4.3.5.tar.gz", hash = "sha256:ca1dabc274b95efa7a46597f464ec27484b30f32cb89872d14d66541284d4f01"},
+    {file = "nuitka-4.4.4.tar.gz", hash = "sha256:9bd3f93943d96f2688a25a23879560c4aa0b95c9c4b8033f88f718669273c4e5"},
 ]
 
 [package.extras]
@@ -1801,4 +1801,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "2ea3755ba76edd26f0c3faa09c411dbfacf3e295526cc260310a44be3656975c"
+content-hash = "a418ef4d03adc9b63ad016a7698a99a55e6ce0a08b68e549b44e362e318bdfb8"
